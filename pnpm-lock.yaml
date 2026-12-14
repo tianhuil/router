@@ -38,6 +38,9 @@ importers:
       '@json2csv/plainjs':
         specifier: ^7.0.8
         version: 7.0.8
+      '@mockatoo/connect-authjs':
+        specifier: 0.3.0
+        version: 0.3.0(@auth/core@0.41.3)
       '@next/env':
         specifier: ^15.5.25
         version: 15.5.25
@@ -1364,6 +1367,14 @@ packages:
 
   '@kwsites/promise-deferred@1.1.1':
     resolution: {integrity: sha512-GaHYm+c0O9MjZRu0ongGBRbinu8gVAMd2UZjji6jVmqKtZluZnptXGWhz1E8j8D2HJ3f/yMxKAUC0b+57wncIw==}
+
+  '@mockatoo/connect-authjs@0.3.0':
+    resolution: {integrity: sha512-J/G9jrRnX4A64aLMxwW/sKXnwTg/Lin5Q7iqRYPaLGe12N8tuOtgmyYWli0twLDAK9zeyfx3WG7WUFyYZu+cdQ==}
+    peerDependencies:
+      '@auth/core': '>=0.37.1'
+    peerDependenciesMeta:
+      '@auth/core':
+        optional: true
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -6729,6 +6740,10 @@ snapshots:
       - supports-color
 
   '@kwsites/promise-deferred@1.1.1': {}
+
+  '@mockatoo/connect-authjs@0.3.0(@auth/core@0.41.3)':
+    optionalDependencies:
+      '@auth/core': 0.41.3
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
